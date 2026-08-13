@@ -1,4 +1,4 @@
-# Hi there, I'm Muhammad Risco Ramdani 👋
+# Hi there, I'm Risco 👋
 
 <p align="left">
   <a href="https://linkedin.com" target="_blank">

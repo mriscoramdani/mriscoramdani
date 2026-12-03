@@ -14,6 +14,7 @@ When I'm away from the screen, I stay active with running and badminton, spend t
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 
+<img src="https://raw.githubusercontent.com/mriscoramdani/mriscoramdani/main/assets/sitting-cat-nyan.gif" alt="Cat" height="22" /><img src="https://raw.githubusercontent.com/mriscoramdani/mriscoramdani/main/assets/sitting-cat-nyan.gif" alt="Cat" height="22" />
 <img src="https://raw.githubusercontent.com/mriscoramdani/mriscoramdani/main/assets/sitting-cat-nyan.gif" alt="Cat" height="22" />
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=mriscoramdani&theme=tokyonight&hide_border=true&background=0D1117)](https://git.io/streak-stats)

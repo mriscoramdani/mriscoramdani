@@ -1,4 +1,4 @@
-### Hi, I'm Co <img src="https://raw.githubusercontent.com/mriscoramdani/mriscoramdani/main/assets/cat-thumbs-up.gif" alt="Cat" height="22" />
+### <img src="https://raw.githubusercontent.com/mriscoramdani/mriscoramdani/main/assets/sitting-cat-nyan.gif" alt="Cat" height="22" /> Hi, I'm Co
 
 I build and maintain large-scale Android apps using Kotlin and Jetpack Compose, with a strong focus on clean structure, smooth releases, automated code checks, and app security. Outside of Android development, I like building local AI and automation workflows on macOS, creating small personal utility apps, and keeping daily routines running smoothly.
 

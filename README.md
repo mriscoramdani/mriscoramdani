@@ -1,10 +1,8 @@
-### Risco
+Android Engineer focused on reliable mobile apps, app security, and practical workflow automation.
 
-Android Engineer focused on high-reliability mobile systems, mobile application security, and developer workflow automation.
+I build and maintain large-scale Android apps using Kotlin and Jetpack Compose, with a strong focus on clean structure, smooth releases, automated code checks, and app security. Outside of Android development, I like building local AI and automation workflows on macOS, creating small personal utility apps, and keeping daily routines running smoothly.
 
-I architect and maintain large-scale mobile applications using Kotlin, Jetpack Compose, and Clean Architecture with Kotlin Flow and Dagger Hilt. My work centers on multi-module Gradle build systems—including Version Catalogs and custom `build-logic` convention plugins—alongside release gatekeeping, CI/CD quality gates, and static analysis enforcement via custom Android Lint detectors, Detekt, and SonarLint.
-
-Beyond core mobile engineering, I focus on mobile security hardening such as certificate pinning and runtime tamper defense, as well as local AI and workflow automation running natively on macOS with Ollama, n8n, Qdrant, `whisper.cpp`, and Node.js. Outside of software engineering, I keep an active routine in running and badminton, enjoy minimalist home DIY, and unwind with story-driven games like *Final Fantasy VII*.
+When I'm away from the screen, I stay active with running and badminton, spend time on simple home DIY projects, and unwind with story-driven games like *Final Fantasy VII*.
 
 ---
 

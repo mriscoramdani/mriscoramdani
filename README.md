@@ -1,4 +1,4 @@
-### Muhammad Risco
+### Risco
 
 Android Engineer focused on high-reliability mobile systems, mobile application security, and developer workflow automation.
 

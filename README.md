@@ -2,7 +2,7 @@
 
 I build and maintain large-scale Android apps using Kotlin and Jetpack Compose, with a strong focus on clean structure, smooth releases, automated code checks, and app security. Outside of Android development, I like building local AI and automation workflows on macOS, creating small personal utility apps, and keeping daily routines running smoothly.
 
-When I'm away from the screen, I stay active with running and badminton, spend time on simple home DIY projects, and unwind with story-driven games like *Final Fantasy VII* <img src="https://raw.githubusercontent.com/mriscoramdani/mriscoramdani/main/assets/sitting-cat-nyan.gif" alt="Cat" height="22" />.
+When I'm away from the screen, I stay active with running and badminton, spend time on simple home DIY projects, and unwind with story-driven games like *Final Fantasy VII*.
 
 ---
 
@@ -14,6 +14,6 @@ When I'm away from the screen, I stay active with running and badminton, spend t
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 
-<br>
+<img src="https://raw.githubusercontent.com/mriscoramdani/mriscoramdani/main/assets/sitting-cat-nyan.gif" alt="Cat" height="22" />
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=mriscoramdani&theme=tokyonight&hide_border=true&background=0D1117)](https://git.io/streak-stats)
